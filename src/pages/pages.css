@@ -1,0 +1,18 @@
+.page {
+  padding: 80px 40px;
+  min-height: 100vh;
+
+  /* animation */
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

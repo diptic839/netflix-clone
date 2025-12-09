@@ -1,0 +1,14 @@
+.nfCard {
+  width: 160px;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.nfCard img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.nfCard:hover {
+  transform: scale(1.15);
+}

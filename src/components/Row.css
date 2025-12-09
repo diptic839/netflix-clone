@@ -1,0 +1,63 @@
+/* components/Row.css */
+.row__section {
+  margin: 30px 56px;
+  position: relative;
+}
+
+.row__titleWrap {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: 12px;
+}
+
+.row__title { font-size: 1.6rem; margin:0; }
+
+.row__actions {
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.row__see {
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,0.75);
+  cursor: pointer;
+}
+
+.row__arrows { display:flex; gap:6px; }
+
+.row__arrow {
+  background: rgba(255,255,255,0.06);
+  border:none;
+  color: #fff;
+  padding:6px 10px;
+  cursor:pointer;
+  border-radius:4px;
+}
+
+.row__posters {
+  display:flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+.row__posters::-webkit-scrollbar { display:none; }
+
+.posterCard {
+  min-width: 160px;
+  transition: transform 250ms ease;
+  border-radius:6px;
+  overflow:hidden;
+}
+.posterCard__img {
+  width:100%;
+  display:block;
+  border-radius:6px;
+  transform-origin: center center;
+}
+.posterCard:hover { transform: scale(1.08); z-index: 20; }
+.posterCard__img--large { min-height: 240px; }
+.row__posters--large .posterCard { min-width: 220px; }
